@@ -1,0 +1,16 @@
+package com.dev.demo_reviewbot;
+
+/** Petite calculatrice de démonstration. */
+public final class Calc {
+
+    /**
+     * Additionne deux entiers.
+     *
+     * @param a le premier entier
+     * @param b le second entier
+     * @return la somme
+     */
+    public int add(int a, int b) {
+        return a + b;
+    }
+}
