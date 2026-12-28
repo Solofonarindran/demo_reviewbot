@@ -19,15 +19,5 @@ public final class Calc {
         return a / b;
     }
 
-    public int length() {
-        String text = null;
-        return text.length();
-    }
 
-    public int absolute(int value) {
-        if (value < 0) {
-            return -value;
-        }
-        return value;
-    }
 }
