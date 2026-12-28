@@ -13,4 +13,21 @@ public final class Calc {
     public int add(int a, int b) {
         return a + b;
     }
+
+    public int divide(int a, int b) {
+        int unused = 42;
+        return a / b;
+    }
+
+    public int length() {
+        String text = null;
+        return text.length();
+    }
+
+    public int absolute(int value) {
+        if (value < 0) {
+            return -value;
+        }
+        return value;
+    }
 }
