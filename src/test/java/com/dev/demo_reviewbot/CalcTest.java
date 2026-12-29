@@ -12,4 +12,9 @@ class CalcTest {
     void addsTwoNumbers() {
         assertEquals(5, calc.add(2, 3));
     }
+
+    @Test
+    void dividesTwoNumbers() {
+        assertEquals(3, calc.divide(10, 2));
+    }
 }
