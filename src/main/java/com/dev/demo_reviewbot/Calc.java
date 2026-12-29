@@ -19,5 +19,12 @@ public final class Calc {
         return a / b;
     }
 
+    public int absolutePrim(int value) {
+        if (value < 0) {
+            return -value;
+        }
+        return value;
+    }
+
 
 }
